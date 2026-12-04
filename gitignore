@@ -1,0 +1,8 @@
+.env
+*.pem
+.venv/
+__pycache__/
+*.pyc
+reviews.db
+.pytest_cache/
+reviews.db-journal
